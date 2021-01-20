@@ -4,16 +4,12 @@ You can fix preexisting changes to biomes if they are still messed up:
 **!!! This is PACK specific, currently, not world specific. !!!**
 
 1. Part A: Recreate It
-    1. Download a NEW instance of the _**initial**_ version _**you started on**_ of pack you are using.
+    1. Download a NEW instance of the _**old**_ version of pack you were using before updating.
         1. You DO NOT need to do this in your existing pack.
-    1. [Download the Biome Id Fixer Mod from Curse.](https://www.curseforge.com/minecraft/mc-mods/biome-id-fixer)
-    1. Start the pack, and if on a client, load a world.
+    1. [Download the Biome Id Fixer Mod from Curse.](https://www.curseforge.com/minecraft/mc-mods/biome-id-fixer) for both your OLD and CURRENT pack.
+    1. Start the OLF pack, and if on a client, load a world.
     1. Close the game.
-1. Part B: Update It
-    1. Update the pack to the next version you loaded your world on.
-    1. Repeat steps 2 and 3 in Part A.
-    1. Repeat for ALL versions of the pack you loaded your world on.
-3. Part C: Copy It
+1. Part B: Copy It
     1. Once on the last version of the pack your world was loaded on:
     1. In the ROOT/MAIN directory of your ModPack:
     1. Copy biomeidfixer(doNOTedit).json.
