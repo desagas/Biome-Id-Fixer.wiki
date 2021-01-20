@@ -1,0 +1,3 @@
+## You can share the file:
+
+So, if you as a Pack Maker want to make sure all biome additions and deletions do not cause major issues, and you always want to keep ABC biome with 123 id, then all you have to do is include the copied biomeidfixer(doNOTedit).json file in your download, in the MAIN directory of your pack! This way, no matter what version someone downloads first, and what version they end up on, everything will be streamlined.
