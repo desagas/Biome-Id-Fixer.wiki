@@ -14,3 +14,5 @@ You can fix preexisting changes to biomes if they are still messed up:
     1. In the ROOT/MAIN directory of your ModPack:
     1. Copy biomeidfixer(doNOTedit).json.
     1. Paste the above file into your CURRENT pack.
+
+While you could go back more versions, new biome ids have likely already been written to new chunks, and things may become worse.
