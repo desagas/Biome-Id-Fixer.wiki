@@ -9,7 +9,7 @@
         * I played ATM6 first on 1.3.5)
     1. Download the Biome Id Fixer Mod from Curse. Install on both your old and current pack.
         * (Biome Id Fixer added to 1.3.5 and 1.4.1)
-    1. Start the old pack, and if on a client, load any world or server you play on.
+    1. Start the old version of the pack, and if on a client, load any world or server you play on.
         * (OPEN world on 1.3.5)
     1. Close the game.
         * (Close 1.3.5)
