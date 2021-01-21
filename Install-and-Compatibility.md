@@ -141,7 +141,7 @@ _**(bolded / italicized mods add biomes that I know of)**_
 * light-overlay-5.6.1.jar
 * LightingWand-1.16.4-1.7.3.jar
 * Lollipop-1.16.4-3.2.4.jar
-* **mahoutsukai-1.16.4-v1.26.15.jar**
+* _**mahoutsukai-1.16.4-v1.26.15.jar**_
 * managear-1.16.3-2.2.3.jar
 * Mantle-1.16.4-1.6.52.jar
 * mcjtylib-1.16-5.0.15.jar
@@ -192,7 +192,7 @@ _**(bolded / italicized mods add biomes that I know of)**_
 * Quark-r2.4-294.jar
 * randompatches-2.1.5-forge.jar
 * rangedpumps-0.8.2.jar
-* **ratlantis-1.0.0-1.16.3.jar**
+* _**ratlantis-1.0.0-1.16.3.jar**_
 * rats-7.0.4-1.16.3.jar
 * ReAuth-1.16-Forge-3.9.3.jar
 * refinedstorage-1.9.11.jar
