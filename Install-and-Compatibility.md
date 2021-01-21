@@ -1,11 +1,10 @@
-Welcome to the Biome-Id-Fixer wiki!
-
-[Download from Curse or on the Launcher](https://www.curseforge.com/minecraft/mc-mods/biome-id-fixer)
+#### [Download from Curse or on the Launcher](https://www.curseforge.com/minecraft/mc-mods/biome-id-fixer), and place into the `mods` folder in your pack.
 
 Works on 1.16.4 and 1.16.5
 
 ## Current Mod Compatibility:
-_**(bolded mods add biomes)**_
+_**(bolded / italicized mods add biomes that I know of)**_
+    * (indented mods use biome information to function)
 * absentbydesign-1.16.4-1.3.1.jar
 * AdditionalEnchantedMiner-1.16.4-16.1.4.jar
 * ae2extras-1.2-1.16.4.jar
@@ -17,7 +16,7 @@ _**(bolded mods add biomes)**_
 * angelring-1.16.3-1.3.3.jar
 * Apotheosis-1.16.3-4.4.1.jar
 * AppleSkin-mc1.16.2-forge-1.0.14.jar
-* **appliedenergistics2-8.2.0-beta.2.jar**
+* _**appliedenergistics2-8.2.0-beta.2.jar**_
 * Aquaculture-1.16.4-2.1.12.jar
 * archers_paradox-1.16.3-1.1.1.jar
 * architectury-1.3.80-forge.jar
@@ -32,8 +31,8 @@ _**(bolded mods add biomes)**_
 * BetterAdvancements-1.16.4-0.1.0.104.jar
 * BetterMineshafts-Forge-1.16.3-1.1.1.jar
 * biggerreactors-1.16.4-0.4.3-beta.jar
-* biomeidfixer-1.16.4-0.0.0.s1.jar
-* **BiomesOPlenty-1.16.4-13.0.0.428-universal.jar**
+    * biomeidfixer-1.16.4-0.0.0.s1.jar
+* _**BiomesOPlenty-1.16.4-13.0.0.428-universal.jar**_
 * BloodMagic-1.16.3-3.0.5-10.jar
 * Bookshelf-1.16.4-9.3.25.jar
 * Botania-1.16.4-410.jar
@@ -41,11 +40,11 @@ _**(bolded mods add biomes)**_
 * BotanyTrees-1.16.4-2.0.7.jar
 * buildinggadgets-1.16.4-3.7.3.jar
 * bwncr-1.16.4-3.9.16.jar
-* **byg-1.1.7-BETA-v2.jar**
+* _**byg-1.1.7-BETA-v2.jar**_
 * camera-1.16.4-1.0.8.jar
 * cc-tweaked-1.16.4-1.95.1.jar
 * chiselsandbits-0.2.9-RELEASE.jar
-* chocolate-1.3.0-1.16.4.jar
+    * chocolate-1.3.0-1.16.4.jar
 * citadel-1.5.3.jar
 * cleancut-mc1.16-2.2-forge.jar
 * ClientTweaks_1.16.3-5.2.0.jar
@@ -106,7 +105,7 @@ _**(bolded mods add biomes)**_
 * forbidden_arcanus-1.16.4-1.0.0.jar
 * forge-1.16.4-geckolib-3.0.0.jar
 * ftb-backups-2.1.1.6.jar
-* ftb-chunks-1604.2.2.57.jar
+    * ftb-chunks-1604.2.2.57.jar
 * ftb-gui-library-1604.1.1.26.jar
 * ftb-ranks-1604.1.1.9.jar
 * ftb-teams-1604.1.0.13.jar
@@ -168,16 +167,16 @@ _**(bolded mods add biomes)**_
 * MysticalCustomization-1.16.4-2.1.2.jar
 * MythicBotany-1.16.3-1.2.0.jar
 * NaturesAura-33.4.jar
-* NaturesCompass-1.16.4-1.8.6.jar
+    * NaturesCompass-1.16.4-1.8.6.jar
 * NetherPortalFix_1.16.3-7.2.1.jar
 * nomowanderer_MC1.16.4_1.1.jar
 * observerlib-1.16.4-1.5.1.jar
 * omgourd-1.16.3-1.1.0.jar
 * PackMenu-1.16.3-2.3.0.jar
-* pamhc2crops-1.16.3-1.0.1.jar
+    * pamhc2crops-1.16.3-1.0.1.jar
 * pamhc2foodcore-1.16.3-1.0.0.jar
 * pamhc2foodextended-1.16.3-1.0.0.jar
-* pamhc2trees-1.16.3-1.0.0.jar
+    * pamhc2trees-1.16.3-1.0.0.jar
 * Patchouli-1.16.4-48.jar
 * pedestals-0.8p.jar
 * phosphophyllite-1.16.4-0.4.0-beta.jar
