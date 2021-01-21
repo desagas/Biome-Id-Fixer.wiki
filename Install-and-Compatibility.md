@@ -1,6 +1,6 @@
 #### [Download from Curse or on the Launcher](https://www.curseforge.com/minecraft/mc-mods/biome-id-fixer), and place into the `mods` folder in your pack.
 
-Works on 1.16.4 and 1.16.5
+Works on 1.16.4.35.1.29 onward, and 1.16.5
 
 ## Current Mod Compatibility:
 _**(bolded / italicized mods add biomes that I know of)**_
