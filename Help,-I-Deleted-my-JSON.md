@@ -1,6 +1,6 @@
 !! DON'T PANIC !!
 
-## You can recreate the biomeMap if you lose it.
+## You can recreate the BiomeIdFixer json if you lose it.
 
 ### _**This will only for versions of the pack when you had this mod installed.**_
 
