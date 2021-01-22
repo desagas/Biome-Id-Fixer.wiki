@@ -252,4 +252,5 @@ _**(bolded / italicized mods add biomes that I know of)**_
 * woot-1.16.4-1.0.3.0.jar
 * xnet-1.16-3.0.11.jar
 * XNetGases-1.16.4-2.2.3.jar
-* xptome-1.16.4-v2.0.jar 
+* xptome-1.16.4-v2.0.jar
+* _**endergetic-1.16.4-3.0.0.jar**_
