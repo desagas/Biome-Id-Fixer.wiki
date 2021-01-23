@@ -22,9 +22,9 @@
             * (I updated to 1.3.7, 1.3.9b, and 1.4.0, but not 1.4.1)
 1. Part B: Copy It
     1. Once on the last version of the pack your world was loaded, not the current version):
-    1. In the ROOT/MAIN directory of your ModPack:
+    1. In the world/biomeidfixer directory of your older version pack:
     1. Copy biomeidfixer(doNOTedit).json.
-    1. Paste the above file into the main directory of your current pack.
+    1. Paste the above file into the world/biomeidfixer directory of your current pack.
 1.  Part C(omplete): Play It
     1. Literally, play your current pack.
 
