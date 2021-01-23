@@ -1,0 +1,3 @@
+#### So, if you are one of the people who like to update a lot and often, be warned: this mod is perfect for you, provided you have it from the get go. If you do not have it installed, this is what happens:
+
+###### If you load chunks with plains, biome id 1, and then shift, and then load chunks when plains is id 10, and then load chunks when plains is id 30, the biome names will change, even though the biome id remains the same, and you will have three different kinds of biomes in those three areas. No mod can fix that retroactively. So, install this as soon as you can.
