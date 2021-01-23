@@ -8,7 +8,7 @@ becomes
 
     `"140": "minecraft:desert", "2": "minecraft:ice_spikes"`
 
-###### As mentioned, this will change how currently generated biomes ACT, and it will change all future generation of id 2, to id 140, which will not affect the game, as 140 will not be considered desert, and will generate in the logical heat map that the game loosely applies.
+###### As mentioned, this will change how currently generated biomes ACT, and it will change all future generation of id 2, to id 140, which will not affect the game, as 140 will not be considered desert, and will generate in the logical heat map that the game loosely applies, and, minecraft will continue with the same biome, with its new id.
 
 ## Known Biomes
 If you know what biomes switched, exactly what biomes switched, and you are 100% sure, you can go ahead and switch them, just be warned ...
