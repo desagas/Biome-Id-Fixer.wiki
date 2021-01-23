@@ -6,3 +6,10 @@ Welcome to the Biome-Id-Fixer wiki!
 * [Compatibility and General](https://github.com/desagas/Biome-Id-Fixer/wiki/Install-and-Compatibility)
 * [The JSON File](https://github.com/desagas/Biome-Id-Fixer/wiki/The-biomeidfixer(doNOTedit).json-File)
 * [Transferring the File](https://github.com/desagas/Biome-Id-Fixer/wiki/Transfer-the-File)
+
+<details>
+  <summary>How the JSON works, part A</summary>
+  
+[![How the JSON Works]({http://img.youtube.com/vi/97HLemVxpb0/mqdefault.jpg})](https://www.youtube.com/watch?v=97HLemVxpb0 "How the JSON Works")
+  
+</details>
