@@ -10,6 +10,6 @@ Welcome to the Biome-Id-Fixer wiki!
 <details>
   <summary>How the JSON works, part A</summary>
   
-[![How the JSON Works]({http://img.youtube.com/vi/97HLemVxpb0/mqdefault.jpg})](https://www.youtube.com/watch?v=97HLemVxpb0 "How the JSON Works")
+[![How the JSON Works](http://img.youtube.com/vi/97HLemVxpb0/maxresdefault.jpg)](https://www.youtube.com/watch?v=97HLemVxpb0 "How the JSON Works")
   
 </details>
