@@ -1,22 +1,22 @@
 You can fix preexisting shifting of biomes, but only recommended for one version back, if this mod was not previously installed:
 * ###### As in, things like grass, sky, light, mobs, colors, etc have been changed due to shifting biome ids (suddenly, where a plain used to be, mminecraft now considers it a desert --> the generation is still the same, grass everywhere, the color is now yellowish, and it never rains or snows).
 
-**This is PACK specific, currently, not world specific. It will be world specific in the next update of the mod.**
+**Biome Id Fixer is world specific. Meaning every server and sp world you play on can have different biome settings.**
 
 1. Part A: Recreate It
     1. Download a _**new**_ instance of the _**last version**_ of the pack _**you played.**_
         * I played ATM6 last on 1.3.7)
     1. Download the Biome Id Fixer Mod from Curse. Install on both your old and current pack.
         * (Biome Id Fixer added to 1.3.7 and 1.3.8)
-    1. Start the old version of the pack, and if on a client, load any world or server you play on.
+    1. Start the old version of the pack. If on a client, load any singleplayer world in the machine, if on a server, load the server machine.
         * (OPEN world on 1.3.7)
     1. Close the game.
         * (Close 1.3.7)
 1. Part B: Copy It
     1. Once on the last version of the pack your world was loaded, not the current version):
-    1. In the ROOT/MAIN directory of your ModPack:
-    1. Copy biomeidfixer(doNOTedit).json.
-    1. Paste the above file into the main directory of your current pack.
+    1. In the ROOT/<Your World Name>/biomeidfixer (server) or ROOT/saves/<Your World Name>/biomeidfixer (singleplayer) directory of your ModPack:
+    1. Copy BiomeIdFixer.json.
+    1. Paste the above file into the same directory of your current pack.
 1.  Part C(omplete): Play It
     1. Literally, play your current pack.
 
