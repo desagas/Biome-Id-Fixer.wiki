@@ -8,6 +8,12 @@ Welcome to the Biome-Id-Fixer wiki!
 * [Transferring the File](https://github.com/desagas/Biome-Id-Fixer/wiki/Transfer-the-File)
 
 <details>
+  <summary>How the Biomes Change</summary>
+  
+[![How the JSON Works](https://img.youtube.com/vi/O8qa0LHJYKA/0.jpg)](https://www.youtube.com/watch?v=O8qa0LHJYKA)
+  
+</details>
+<details>
   <summary>How the JSON works, part A</summary>
   
 [![How the JSON Works](https://img.youtube.com/vi/97HLemVxpb0/0.jpg)](https://www.youtube.com/watch?v=97HLemVxpb0)
